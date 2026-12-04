@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61541664-F641-4F04-B720-7F5AD4D2CE49}|StudentsApp\\StudentsApp.csproj|c:\\tdtu 2024-2028\\ch\u00EDnh th\u1EE9c\\n\u0103m 3\\software\\lab6\\studentsapp\\studentsapp\\controllers\\tblstudentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61541664-F641-4F04-B720-7F5AD4D2CE49}|StudentsApp\\StudentsApp.csproj|solutionrelative:studentsapp\\controllers\\tblstudentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61541664-F641-4F04-B720-7F5AD4D2CE49}|StudentsApp\\StudentsApp.csproj|C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\studentsapp\\views\\tblstudents\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{61541664-F641-4F04-B720-7F5AD4D2CE49}|StudentsApp\\StudentsApp.csproj|solutionrelative:studentsapp\\views\\tblstudents\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61541664-F641-4F04-B720-7F5AD4D2CE49}|StudentsApp\\StudentsApp.csproj|C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\studentsapp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{61541664-F641-4F04-B720-7F5AD4D2CE49}|StudentsApp\\StudentsApp.csproj|solutionrelative:studentsapp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61541664-F641-4F04-B720-7F5AD4D2CE49}|StudentsApp\\StudentsApp.csproj|C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\studentsapp\\model1.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{61541664-F641-4F04-B720-7F5AD4D2CE49}|StudentsApp\\StudentsApp.csproj|solutionrelative:studentsapp\\model1.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61541664-F641-4F04-B720-7F5AD4D2CE49}|StudentsApp\\StudentsApp.csproj|C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\studentsapp\\model1.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{61541664-F641-4F04-B720-7F5AD4D2CE49}|StudentsApp\\StudentsApp.csproj|solutionrelative:studentsapp\\model1.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61541664-F641-4F04-B720-7F5AD4D2CE49}|StudentsApp\\StudentsApp.csproj|C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\studentsapp\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{61541664-F641-4F04-B720-7F5AD4D2CE49}|StudentsApp\\StudentsApp.csproj|solutionrelative:studentsapp\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61541664-F641-4F04-B720-7F5AD4D2CE49}|StudentsApp\\StudentsApp.csproj|C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\studentsapp\\model1.edmx.diagram||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{61541664-F641-4F04-B720-7F5AD4D2CE49}|StudentsApp\\StudentsApp.csproj|solutionrelative:studentsapp\\model1.edmx.diagram||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61541664-F641-4F04-B720-7F5AD4D2CE49}|StudentsApp\\StudentsApp.csproj|C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\studentsapp\\model1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61541664-F641-4F04-B720-7F5AD4D2CE49}|StudentsApp\\StudentsApp.csproj|solutionrelative:studentsapp\\model1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\StudentsApp\\Model1.edmx",
+              "RelativeDocumentMoniker": "StudentsApp\\Model1.edmx",
+              "ToolTip": "C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\StudentsApp\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "StudentsApp\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-10-20T17:01:13.65Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\StudentsApp\\Views\\tblStudents\\Index.cshtml",
+              "RelativeDocumentMoniker": "StudentsApp\\Views\\tblStudents\\Index.cshtml",
+              "ToolTip": "C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\StudentsApp\\Views\\tblStudents\\Index.cshtml",
+              "RelativeToolTip": "StudentsApp\\Views\\tblStudents\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAiwDUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-21T03:29:49.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "tblStudentsController.cs",
+              "DocumentMoniker": "C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\StudentsApp\\Controllers\\tblStudentsController.cs",
+              "RelativeDocumentMoniker": "StudentsApp\\Controllers\\tblStudentsController.cs",
+              "ToolTip": "C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\StudentsApp\\Controllers\\tblStudentsController.cs",
+              "RelativeToolTip": "StudentsApp\\Controllers\\tblStudentsController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAiwAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T18:31:12.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Model1.Context.tt",
+              "DocumentMoniker": "C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\StudentsApp\\Model1.Context.tt",
+              "RelativeDocumentMoniker": "StudentsApp\\Model1.Context.tt",
+              "ToolTip": "C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\StudentsApp\\Model1.Context.tt",
+              "RelativeToolTip": "StudentsApp\\Model1.Context.tt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-10-20T17:27:57.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Model1.edmx.diagram",
+              "DocumentMoniker": "C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\StudentsApp\\Model1.edmx.diagram",
+              "RelativeDocumentMoniker": "StudentsApp\\Model1.edmx.diagram",
+              "ToolTip": "C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\StudentsApp\\Model1.edmx.diagram",
+              "RelativeToolTip": "StudentsApp\\Model1.edmx.diagram",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-10-20T17:12:30.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Model1.Designer.cs",
+              "DocumentMoniker": "C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\StudentsApp\\Model1.Designer.cs",
+              "RelativeDocumentMoniker": "StudentsApp\\Model1.Designer.cs",
+              "ToolTip": "C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\StudentsApp\\Model1.Designer.cs",
+              "RelativeToolTip": "StudentsApp\\Model1.Designer.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwAYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T17:12:14.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\StudentsApp\\Web.config",
+              "RelativeDocumentMoniker": "StudentsApp\\Web.config",
+              "ToolTip": "C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\StudentsApp\\Web.config",
+              "RelativeToolTip": "StudentsApp\\Web.config",
+              "ViewState": "AgIAADYAAAAAAAAAAABBwEUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-10-20T16:25:46.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Model1.tt",
+              "DocumentMoniker": "C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\StudentsApp\\Model1.tt",
+              "RelativeDocumentMoniker": "StudentsApp\\Model1.tt",
+              "ToolTip": "C:\\TDTU 2024-2028\\Ch\u00EDnh th\u1EE9c\\N\u0103m 3\\Software\\Lab6\\StudentsApp\\StudentsApp\\Model1.tt",
+              "RelativeToolTip": "StudentsApp\\Model1.tt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-10-20T17:28:00.016Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
